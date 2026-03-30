@@ -177,10 +177,7 @@ const buttonStyle = {
   padding: "10px",
 };
 
-const iconStyle = {
-  marginRight: "10px",
-  color: "#01eeff",
-};
+
 
 const linkStyle = {
   color: "white",
